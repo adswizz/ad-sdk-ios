@@ -13,7 +13,7 @@ The **_AdswizzSDK_** tvOS framework uses the same integration mechanism as on iO
 There are two mandatory string settings that allow AdswizzSDK to be initialized properly: **_installationId_** and **_playerId_**. 
 **_appStoreId_** is optional. If not provided, during initialization the SDK will attempt to fetch it remotely using Apple's public lookup API.
 
-You can either set them in your Info.plist file with the **_AdswizzAdSDKInstallationId_** key, **_AdswizzAdSDKPlayerId_** and **_AdswizzAdSDKAppStoreId_** respectively (see [Changes in your Info.pList file](#changes-in-your-infoplist-file)), or set them programmatically in which case the Info.plist values will be overridden.
+You can either set them in your Info.plist file with the **_AdswizzAdSDKInstallationId_** key, **_AdswizzAdSDKPlayerId_** and **_AdswizzAdSDKAppStoreId_** respectively (see [Changes in your Info.pList file](/iOS/SDKiOS/GetStarted#changes-in-your-infoplist-file)), or set them programmatically in which case the Info.plist values will be overridden.
 
 To programmatically set the **_installationId_**, **_playerId_** and **_appStoreId_** string settings you use a configuration object which is an instance of **_AdswizzSDKConfig_**.
 

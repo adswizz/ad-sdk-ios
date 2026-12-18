@@ -3,6 +3,7 @@
 
 *   Xcode 14+
 *   Swift 5.6+ if the integration app uses Swift, or Objective-C
+*   iOS 15.0+
 *   Framework binaries - via Cocoapods, Carthage or manually added
 
 ## Dependencies

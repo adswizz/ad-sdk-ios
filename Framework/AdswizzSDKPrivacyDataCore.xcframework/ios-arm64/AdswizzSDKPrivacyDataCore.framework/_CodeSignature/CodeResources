@@ -14,7 +14,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		iJWAQZtqBLWX8Mu5qTwTK4QhKb8=
+		ijIu9mHunY8W/2snFG317boDr5s=
 		</data>
 		<key>Modules/AdswizzSDKPrivacyDataCore.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -22,19 +22,19 @@
 		</data>
 		<key>Modules/AdswizzSDKPrivacyDataCore.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		R9us/AetCDHy8zmC5QuM0UfSFSg=
+		1k+ob/Qv7r5RMM2y8clUeHl1m+4=
 		</data>
 		<key>Modules/AdswizzSDKPrivacyDataCore.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		ZewM6OZgo1r5ixPlqBdAQe6r8fo=
+		0+qK4W77AvgqEBj8O5jgoEQuwmw=
 		</data>
 		<key>Modules/AdswizzSDKPrivacyDataCore.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		R9us/AetCDHy8zmC5QuM0UfSFSg=
+		1k+ob/Qv7r5RMM2y8clUeHl1m+4=
 		</data>
 		<key>Modules/AdswizzSDKPrivacyDataCore.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		1WDqmIDGmFgEJHFfN+MxG4QJhB0=
+		fpeBh/04PNQEB96a2y7S3MSfP3c=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -68,28 +68,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			6tPBRr1vaEMqB2bujz/I3mXQspYq3M+tcdFyHCOPV14=
+			9k4TQYvODCB1ECwVQp2p9zVKDt6JNqg2ZvdtjKYzpZw=
 			</data>
 		</dict>
 		<key>Modules/AdswizzSDKPrivacyDataCore.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2vdFXBCyCGgHPuvitsb/7zr9znHOY5g6GGo9b+GQi64=
+			P0H8zOYKbARoGGo8usgv5j/GI5L9e1jq3QTGmO32Ffc=
 			</data>
 		</dict>
 		<key>Modules/AdswizzSDKPrivacyDataCore.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6tPBRr1vaEMqB2bujz/I3mXQspYq3M+tcdFyHCOPV14=
+			9k4TQYvODCB1ECwVQp2p9zVKDt6JNqg2ZvdtjKYzpZw=
 			</data>
 		</dict>
 		<key>Modules/AdswizzSDKPrivacyDataCore.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2sp8vMkrr60A7baPaK0fJA35h57XMElB4T1X5zAYKDc=
+			iO8iaGTMl5AgyIassSTgM8o2227G8BvlA6xXeal+aUg=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

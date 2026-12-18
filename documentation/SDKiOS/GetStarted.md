@@ -11,6 +11,7 @@ In a server-side insertion scenario, it takes the pressure off your app by makin
 
 *   Xcode 26.0+ (latest recommended). **_AdswizzSDK_** `v8.0.0` binaries are built with Xcode 26.4.1 and Swift 6, so your toolchain needs a Swift 6 compiler to read the concurrency annotations they export
 *   Swift 5.9+ if the integration app uses Swift or Objective-C. Your app may stay in the **Swift 5 language mode**; adopting the Swift 6 language mode is optional
+*   iOS 15.0+, tvOS 15.0+
 *   Framework binaries - either via CocoaPods 1.13.0+, Carthage, Swift Package Manager (v7.9.2+) or archive (manual integration)
 
 > Upgrading from `v7.x`? The public API is now explicit about the main actor. Read the [v8.0.0 migration guide](/iOS/SDKMigrations/v8_0_0.md) first — for most apps the change is annotating the types that own the SDK managers with `@MainActor`.
@@ -160,7 +161,7 @@ You are now ready to install **_AdswizzSDK_** with Carthage. Open Terminal.app, 
 ```ruby
 carthage update --use-xcframeworks
 ```
-If the command runs succesfully, Carthage will create a `Build` folder with all the **_AdswizzSDK_** binaries.
+If the command runs successfully, Carthage will create a `Build` folder with all the **_AdswizzSDK_** binaries.
 
 #### Project Setup
 

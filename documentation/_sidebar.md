@@ -72,6 +72,6 @@
 
 - API Docs
     <ul>
-        <li class="linkListItem"><a class="api_url" href="/ios/index.html" target="_blank" rel="noopener" title="API Docs"><img src="/img/doc.text.png" data-origin="img/doc.text.png" alt="Code" style="text-color:red">  API Docs</a></li>
+        <li class="linkListItem"><a class="api_url" href="/iOS/api/index.html" target="_blank" rel="noopener" title="API Docs"><img src="/img/doc.text.png" data-origin="img/doc.text.png" alt="Code" style="text-color:red">  API Docs</a></li>
     </ul>
 

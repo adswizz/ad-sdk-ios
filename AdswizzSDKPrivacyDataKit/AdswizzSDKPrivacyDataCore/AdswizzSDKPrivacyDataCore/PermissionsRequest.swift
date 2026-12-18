@@ -33,16 +33,7 @@ extension PermissionType {
     
     /// Test if the usage strings are present in the main Bundle's Info.plist. See the `usage` var below.
     private var canCheck: Bool {
-        switch self {
-        case .idfa:
-            if #available(iOS 14, *) {
-                return Bundle.main.infoDictionary?[usage] != nil
-            } else {
-                return true
-            }
-        default:
-            return Bundle.main.infoDictionary?[usage] != nil
-        }
+        return Bundle.main.infoDictionary?[usage] != nil
     }
     
     /// Test if a class can be loaded from a given library.
@@ -123,15 +114,11 @@ extension PermissionType {
         case .microphone: return "NSMicrophoneUsageDescription"
         case .speech: return "NSSpeechRecognitionUsageDescription"
         case .calendar:
-#if swift(>=5.9)
             if #available(iOS 17.0, *) {
                 return "NSCalendarsWriteOnlyAccessUsageDescription"
             } else {
                 return "NSCalendarsUsageDescription"
             }
-#else
-            return "NSCalendarsUsageDescription"
-#endif
         case .calendarAdvanced: return "NSCalendarsFullAccessUsageDescription"
         case .contacts: return "NSContactsUsageDescription"
         case .camera: return "NSCameraUsageDescription"

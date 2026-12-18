@@ -121,10 +121,7 @@
         "name": "AdswizzSDKCore",
         "printedName": "AdswizzSDKCore",
         "declKind": "Import",
-        "moduleName": "AdswizzSDKPinpointAnalytics",
-        "declAttributes": [
-          "Preconcurrency"
-        ]
+        "moduleName": "AdswizzSDKPinpointAnalytics"
       },
       {
         "kind": "TypeDecl",
@@ -777,6 +774,16 @@
         "printedName": "AWSCore",
         "declKind": "Import",
         "moduleName": "AdswizzSDKPinpointAnalytics"
+      },
+      {
+        "kind": "Import",
+        "name": "AdswizzSDKCore",
+        "printedName": "AdswizzSDKCore",
+        "declKind": "Import",
+        "moduleName": "AdswizzSDKPinpointAnalytics",
+        "declAttributes": [
+          "Preconcurrency"
+        ]
       },
       {
         "kind": "TypeDecl",
@@ -3716,21 +3723,21 @@
     {
       "filePath": "\/Users\/gitlab\/gitlab-runner\/builds\/builds\/HaNYzgLW\/0\/sdk\/audio-ad-sdk-ios\/AdswizzSDK-develop\/audio-ad-sdk-ios\/AdswizzSDKPinpointAnalytics\/AdswizzSDKPinpointAnalytics\/Public\/AdswizzPinpointConnector.swift",
       "kind": "BooleanLiteral",
-      "offset": 2136,
+      "offset": 2120,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/gitlab\/gitlab-runner\/builds\/builds\/HaNYzgLW\/0\/sdk\/audio-ad-sdk-ios\/AdswizzSDK-develop\/audio-ad-sdk-ios\/AdswizzSDKPinpointAnalytics\/AdswizzSDKPinpointAnalytics\/Public\/AdswizzPinpointConnector.swift",
       "kind": "IntegerLiteral",
-      "offset": 2269,
+      "offset": 2253,
       "length": 2,
       "value": "30"
     },
     {
       "filePath": "\/Users\/gitlab\/gitlab-runner\/builds\/builds\/HaNYzgLW\/0\/sdk\/audio-ad-sdk-ios\/AdswizzSDK-develop\/audio-ad-sdk-ios\/AdswizzSDKPinpointAnalytics\/AdswizzSDKPinpointAnalytics\/Public\/AdswizzPinpointConnector.swift",
       "kind": "IntegerLiteral",
-      "offset": 2308,
+      "offset": 2292,
       "length": 2,
       "value": "10"
     },
@@ -3774,7 +3781,7 @@
       "kind": "StringLiteral",
       "offset": 258,
       "length": 7,
-      "value": "\"8.0.3\""
+      "value": "\"8.1.0\""
     },
     {
       "filePath": "\/Users\/gitlab\/gitlab-runner\/builds\/builds\/HaNYzgLW\/0\/sdk\/audio-ad-sdk-ios\/AdswizzSDK-develop\/audio-ad-sdk-ios\/AdswizzSDKPinpointAnalytics\/AdswizzSDKPinpointAnalytics\/AWSPinpointResponses.swift",
@@ -3842,14 +3849,14 @@
     {
       "filePath": "\/Users\/gitlab\/gitlab-runner\/builds\/builds\/HaNYzgLW\/0\/sdk\/audio-ad-sdk-ios\/AdswizzSDK-develop\/audio-ad-sdk-ios\/AdswizzSDKPinpointAnalytics\/AdswizzSDKPinpointAnalytics\/Public\/AdswizzPinpointConfiguration.swift",
       "kind": "IntegerLiteral",
-      "offset": 2138,
+      "offset": 2176,
       "length": 2,
       "value": "50"
     },
     {
       "filePath": "\/Users\/gitlab\/gitlab-runner\/builds\/builds\/HaNYzgLW\/0\/sdk\/audio-ad-sdk-ios\/AdswizzSDK-develop\/audio-ad-sdk-ios\/AdswizzSDKPinpointAnalytics\/AdswizzSDKPinpointAnalytics\/Public\/AdswizzPinpointConfiguration.swift",
       "kind": "IntegerLiteral",
-      "offset": 2178,
+      "offset": 2216,
       "length": 2,
       "value": "30"
     },
@@ -4297,14 +4304,14 @@
     {
       "filePath": "\/Users\/gitlab\/gitlab-runner\/builds\/builds\/HaNYzgLW\/0\/sdk\/audio-ad-sdk-ios\/AdswizzSDK-develop\/audio-ad-sdk-ios\/AdswizzSDKPinpointAnalytics\/AdswizzSDKPinpointAnalytics\/.gen\/AdswizzSDKPinpointAnalytics\/DispatchTimerFactory.swift",
       "kind": "IntegerLiteral",
-      "offset": 1136,
+      "offset": 1146,
       "length": 3,
       "value": "100"
     },
     {
       "filePath": "\/Users\/gitlab\/gitlab-runner\/builds\/builds\/HaNYzgLW\/0\/sdk\/audio-ad-sdk-ios\/AdswizzSDK-develop\/audio-ad-sdk-ios\/AdswizzSDKPinpointAnalytics\/AdswizzSDKPinpointAnalytics\/.gen\/AdswizzSDKPinpointAnalytics\/DispatchTimerFactory.swift",
       "kind": "IntegerLiteral",
-      "offset": 1523,
+      "offset": 1533,
       "length": 3,
       "value": "100"
     },

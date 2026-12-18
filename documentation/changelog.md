@@ -5,6 +5,36 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [8.1.0] - 2026-12-18
+### Changed
+- Deployment version:
+    - The minimum deployment version for **_AdswizzSDK_**, **_AdswizzSDKPinpointAnalytics_** and **_AdswizzSDKPrivacyDataKit_** was bumped to iOS 15.0 and tvOS 15.0. **_AdswizzWatchSDK_** keeps supporting watchOS 6.1+
+- XCFramework:
+    - **_AdswizzSDK_** binary frameworks are now all compiled in the Swift 6 language mode. Your app may stay in the **Swift 5 language mode**
+- Open Measurement SDK:
+    - Service release that updates to the latest **OM SDK v1.6.12** (certified by IAB). See what's new in Open Measurement SDK [here](https://iabtechlab.com/standards/open-measurement-sdk/)
+- VAST Parser:
+    - Improved VAST parser flexibility so ads are no longer dropped because of missing required XML attributes
+- Swift Concurrency:
+    - `AdLogger` now conforms to `Sendable`; its `level` and `destination` properties can be safely read and set from any thread
+    - `CompanionRenderingMode`, `CompanionResource`, `VastTrackingEvent` and `VastAdParameters` now conform to `Sendable`
+
+### Fixed
+- Main actor isolation:
+    - Fixed a crash on iOS 18.4 to 26.3 when an SDK object, such as an `AdManager`, `AdVideoView` or `AdCompanionView`, was deallocated while a task-local value was bound
+- Invalid time values:
+    - Fixed a crash on ad request when `maxDuration` or the ad duration is too big. NaN, infinite or out of range time values are now safely handled across the SDK
+    - `AdswizzAdZone.Builder.with(maxDuration:)`, `AdswizzShimZone.Builder.with(minExtraDuration:)` and `AdswizzAdRequest.Builder.with(duration:)` now reject invalid values and log a warning
+    - A NaN `minimumSendInterval` in `AdswizzPinpointConfiguration` now falls back to the default 30 seconds and logs a warning
+- VAST error tracking:
+    - Fixed wrapper `<Error>` URLs not being fired when a wrapper has an empty or missing `<VASTAdTagURI>`, or when the wrapper chain ends in a schema-invalid `<Ad>`. The latter now also fails the request with a `request-ads-error` analytics event
+    - A wrapper `<VASTAdTagURI>` that is not a valid URL, answers with an HTTP 4xx/5xx status or fails because of a network error now reports VAST error code `301`
+    - Each wrapper `<Error>` URL is now fired once per ad request, including when the wrapper chain loops back on itself
+    - The `<InLine><Error>` URLs of an invalid inline ad are now fired as well
+- Analytics:
+    - Fixed the `omsdk-adSession-finish` event being logged twice per ad
+    - Fixed the `request-ads-error` event being logged when a wrapper chain ends in an empty VAST response. An empty VAST is now handled the same way whether it is received directly or at the end of a wrapper chain
+
 ## [8.0.3] - 2026-11-04
 ### Fixed
 - Main actor isolation:
@@ -357,7 +387,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Analytics:
     - Service release
 - Integration Guide:
-    - Minor fix in the `carthage.sh` script for [Carthage integrations](/iOS/SDKiOS/GetStarted#custom-carthage-run-script) when the script is executed in the `zsh` interactive shell instead of `bash` 
+    - Minor fix in the `carthage.sh` script for [Carthage integrations](/iOS/SDKiOS/GetStarted#carthage) when the script is executed in the `zsh` interactive shell instead of `bash` 
 - Samples:
     - Updated the [BasicSwiftUIClientSideInsertion](/iOS/SDKiOS/SampleProjects#basicswiftuiclientsideinsertion) sample which improves handling for UI components such as `AdCompanionView` and `AdVideoView` in a SwiftUI app
 

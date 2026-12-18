@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/AdswizzWatchSDK-Swift.h</key>
 		<data>
-		Hg0qhs6JBV3PJUEFyYvhio9HXvI=
+		Ee+Py5lo0MxtiB6ZDwaWrJOrp7c=
 		</data>
 		<key>Headers/AdswizzWatchSDK.h</key>
 		<data>
@@ -14,47 +14,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		FIysZLbhTVreYAOXzVowjr9dioU=
+		xss3pUoGEiQmtdpz7aNPdHlVvEw=
 		</data>
 		<key>Modules/AdswizzWatchSDK.swiftmodule/arm64-apple-watchos-simulator.abi.json</key>
 		<data>
-		7CaScSXSsY82FLvjrv5OORwrGpE=
+		ULeV6hbm/LvEMIX2Fwn5VHba9f4=
 		</data>
 		<key>Modules/AdswizzWatchSDK.swiftmodule/arm64-apple-watchos-simulator.private.swiftinterface</key>
 		<data>
-		LQpy7CAiFuusWgb/hLRr+9HSt60=
+		6wCyFO6pxxvMcvtY6FZNX45ORiA=
 		</data>
 		<key>Modules/AdswizzWatchSDK.swiftmodule/arm64-apple-watchos-simulator.swiftdoc</key>
 		<data>
-		16b++RQrw3N6l39OGmff1Xpi4T0=
+		CwS9P3LNvuQsCMLntWG+3RXTjr4=
 		</data>
 		<key>Modules/AdswizzWatchSDK.swiftmodule/arm64-apple-watchos-simulator.swiftinterface</key>
 		<data>
-		LQpy7CAiFuusWgb/hLRr+9HSt60=
+		6wCyFO6pxxvMcvtY6FZNX45ORiA=
 		</data>
 		<key>Modules/AdswizzWatchSDK.swiftmodule/arm64-apple-watchos-simulator.swiftmodule</key>
 		<data>
-		Edqo5qwSU8mv/wAtSkXd4gDwq2c=
+		Sze9qZ0hxpyx3Z+psXA28/cr/j8=
 		</data>
 		<key>Modules/AdswizzWatchSDK.swiftmodule/x86_64-apple-watchos-simulator.abi.json</key>
 		<data>
-		7CaScSXSsY82FLvjrv5OORwrGpE=
+		ULeV6hbm/LvEMIX2Fwn5VHba9f4=
 		</data>
 		<key>Modules/AdswizzWatchSDK.swiftmodule/x86_64-apple-watchos-simulator.private.swiftinterface</key>
 		<data>
-		63lLFPM6ZtQoX9keBvAhzU05gXg=
+		JLdx7n8fIwbqv9zzUM3K6ur/jSM=
 		</data>
 		<key>Modules/AdswizzWatchSDK.swiftmodule/x86_64-apple-watchos-simulator.swiftdoc</key>
 		<data>
-		CNGlluYb5UFcmPQC/msqHvV7of0=
+		JZsJ6SLISZpQyzhJVP4nqpt+E9Q=
 		</data>
 		<key>Modules/AdswizzWatchSDK.swiftmodule/x86_64-apple-watchos-simulator.swiftinterface</key>
 		<data>
-		63lLFPM6ZtQoX9keBvAhzU05gXg=
+		JLdx7n8fIwbqv9zzUM3K6ur/jSM=
 		</data>
 		<key>Modules/AdswizzWatchSDK.swiftmodule/x86_64-apple-watchos-simulator.swiftmodule</key>
 		<data>
-		YBm657H2D9K1XWj+C1BSpX2dot0=
+		z0FWk76a2ZvzIslJ1kO8L+3RN7Q=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -67,7 +67,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			i0KjsEXq/z7ORbJYygGfQiqU8D+PGn+nGFevvot+Tok=
+			s8Z5OzEwxy5LtixYSLbquEBxcKDRJvsWoFYRda0M2bY=
 			</data>
 		</dict>
 		<key>Headers/AdswizzWatchSDK.h</key>
@@ -81,70 +81,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			z1TW3uhfrEtSePB5zEDWt3Zihkbh9YE2vP/zKMS6JzI=
+			p8BjUfitak/fSaVSyqaB44QmvBlXXh7yc9PPEGrTek0=
 			</data>
 		</dict>
 		<key>Modules/AdswizzWatchSDK.swiftmodule/arm64-apple-watchos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/uJZW5f2Eyo6dtZb5cuU7My4zrNNJWN/v2DqODlcJ0c=
+			RpzW6hrZKl1GZAxyJN3wCrocSuIym2bq/MqZfkfnPhI=
 			</data>
 		</dict>
 		<key>Modules/AdswizzWatchSDK.swiftmodule/arm64-apple-watchos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VQ9bmDdzdSrhW3/4TaF5ZbqUqOlLRlcv8y4QZNH/JWg=
+			MQ8p94sL3SSijeaNFD3HFrNUm7F7LEcCP6NpOQDjEa4=
 			</data>
 		</dict>
 		<key>Modules/AdswizzWatchSDK.swiftmodule/arm64-apple-watchos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/uJZW5f2Eyo6dtZb5cuU7My4zrNNJWN/v2DqODlcJ0c=
+			RpzW6hrZKl1GZAxyJN3wCrocSuIym2bq/MqZfkfnPhI=
 			</data>
 		</dict>
 		<key>Modules/AdswizzWatchSDK.swiftmodule/arm64-apple-watchos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OQnlIWBQaz1YAQ0WZdi2j+ghBjjnG3FUH6kz2YEEflw=
+			W9vVv8N0RDqZj7Z+4uuTB3U1dZZ0CmBOQT8bRpt44ZY=
 			</data>
 		</dict>
 		<key>Modules/AdswizzWatchSDK.swiftmodule/x86_64-apple-watchos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			z1TW3uhfrEtSePB5zEDWt3Zihkbh9YE2vP/zKMS6JzI=
+			p8BjUfitak/fSaVSyqaB44QmvBlXXh7yc9PPEGrTek0=
 			</data>
 		</dict>
 		<key>Modules/AdswizzWatchSDK.swiftmodule/x86_64-apple-watchos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			blf5+3IkR6RJuibZ80LfBSGbuPmTn59ZAKAoeWmpo9M=
+			k+G8SemfBFNORcf3o5dRmhfMUgFJbZvJ2HSv9kuush0=
 			</data>
 		</dict>
 		<key>Modules/AdswizzWatchSDK.swiftmodule/x86_64-apple-watchos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ae7RcNxU8RiUhYH3/blTuHfAaQPCJ58VtOqzwXYCmh8=
+			epNMIY/x5/8kLtQB0PoQMi+5izhDDP1VF9SPjtBnInI=
 			</data>
 		</dict>
 		<key>Modules/AdswizzWatchSDK.swiftmodule/x86_64-apple-watchos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			blf5+3IkR6RJuibZ80LfBSGbuPmTn59ZAKAoeWmpo9M=
+			k+G8SemfBFNORcf3o5dRmhfMUgFJbZvJ2HSv9kuush0=
 			</data>
 		</dict>
 		<key>Modules/AdswizzWatchSDK.swiftmodule/x86_64-apple-watchos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BPGhXeuOm6YQ3DJi1XJ4kGEIhfnT6OpTHHv8JPORGzU=
+			LMdx3X6UXfE53AQAiwkunkIB9tro0iTEc1YahzhfR5k=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

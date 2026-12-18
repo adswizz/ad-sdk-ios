@@ -6,15 +6,15 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		WRPPkzt00pzncHIAVaq15cHhDOU=
+		PwWOaeIC+dEplud+90nsEP44qtA=
 		</data>
 		<key>Headers/AdswizzPrivacyDataInterop.h</key>
 		<data>
-		GLgch7odlxwgdQPapxX9H82559s=
+		WB/WVtxFOjb8uE15E5HcGYp04Zw=
 		</data>
 		<key>Headers/AdswizzSDK-Swift.h</key>
 		<data>
-		f2clK+PGcL9d8JXIWYZVuYUPKEw=
+		SGaHJBJ62aMBDfPc5bdRv4Dp3A0=
 		</data>
 		<key>Headers/AdswizzSDK.h</key>
 		<data>
@@ -86,47 +86,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		AgU97lP0KexppjhxL/fcsUomDc4=
+		Bro/a3b99EoDEI60cBmp12xle38=
 		</data>
 		<key>Modules/AdswizzSDK.swiftmodule/arm64-apple-tvos-simulator.abi.json</key>
 		<data>
-		qfd/vFpqFsL1SJSQ/sD0R+eQ5eI=
+		6aIwDNCTHsseDvLmccuNDYVJQ64=
 		</data>
 		<key>Modules/AdswizzSDK.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
-		ZUr2ATpGYgQzeQY8LiicUXCW9Po=
+		MDrgJyBAJBqWBFvb5wQ1m6yQdkk=
 		</data>
 		<key>Modules/AdswizzSDK.swiftmodule/arm64-apple-tvos-simulator.swiftdoc</key>
 		<data>
-		wwSBuPI/NRK/ITTPbN/uolBzJ2g=
+		JVCwTjyxD0FCaT2ZPr/YR+WYCRU=
 		</data>
 		<key>Modules/AdswizzSDK.swiftmodule/arm64-apple-tvos-simulator.swiftinterface</key>
 		<data>
-		ZUr2ATpGYgQzeQY8LiicUXCW9Po=
+		MDrgJyBAJBqWBFvb5wQ1m6yQdkk=
 		</data>
 		<key>Modules/AdswizzSDK.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		J5o+AAnYCwzGTmhZ2CSWpk7lAI0=
+		/bbLdcCh9yA4zxwP1lua16+YsN4=
 		</data>
 		<key>Modules/AdswizzSDK.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<data>
-		qfd/vFpqFsL1SJSQ/sD0R+eQ5eI=
+		6aIwDNCTHsseDvLmccuNDYVJQ64=
 		</data>
 		<key>Modules/AdswizzSDK.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
-		vC8JIz8aYHFnL3fp+YW+0m7omqE=
+		2SzjppEMEH2GuEBt7mhMoYojaUY=
 		</data>
 		<key>Modules/AdswizzSDK.swiftmodule/x86_64-apple-tvos-simulator.swiftdoc</key>
 		<data>
-		YG0gD4KwI4NnnYAOqV7rc6r0fMc=
+		xidqX0WUwQHgYA3imd1nNQzMNNg=
 		</data>
 		<key>Modules/AdswizzSDK.swiftmodule/x86_64-apple-tvos-simulator.swiftinterface</key>
 		<data>
-		vC8JIz8aYHFnL3fp+YW+0m7omqE=
+		2SzjppEMEH2GuEBt7mhMoYojaUY=
 		</data>
 		<key>Modules/AdswizzSDK.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		eB+zH++/ycVswqevsHOkseaWDSw=
+		SN27i+HWmiHOQraif+T68OdgPDM=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -154,7 +154,7 @@
 		</data>
 		<key>omsdk-v1.js</key>
 		<data>
-		eI9Oq999tkaTkjya7byPbprdbII=
+		G9E00hrLKykTSJ7z+9YyWpNW9oc=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -163,21 +163,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			MN/glFayLoLUVGsaTmGl/hnfEIaJIWM5oqCsZjpt97k=
+			9M4Xy0f2fFziiv9YMpBM8NGPkI3xx+dE1NH7XgXClpE=
 			</data>
 		</dict>
 		<key>Headers/AdswizzPrivacyDataInterop.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			n8577WhSZw0LsTItYdRGSJdCbwzyaV1n3t009W93CR8=
+			V0mLOZ2cDjQ0s8ahOPD1dA8/tXKRSTqKvwMyXniD5TM=
 			</data>
 		</dict>
 		<key>Headers/AdswizzSDK-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			T5fb5awcwtAhl9SSuxo5KjJMvzbw7u3NR4flNNkk/4Q=
+			5O3uy1z2kuk+eax7E7xReIlwgcNOpQi2VJqqqqd6A0A=
 			</data>
 		</dict>
 		<key>Headers/AdswizzSDK.h</key>
@@ -303,70 +303,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			oGXKVY5VzTsuuNDu3y7XpKQw38KG/9YADhzn9m7zHOk=
+			wARRSPgM7uIOiIx08+nVNQdKK264GU1ACGRFLC/Ed7g=
 			</data>
 		</dict>
 		<key>Modules/AdswizzSDK.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PWxtB0VynWrp2Wc0X6ZA6b+JCfeLCjfu0KSZ7idWD1Q=
+			463cR9tpNIVIwTRhAK9vi+6E8ZvqBjTM+s9ynRv+Nd8=
 			</data>
 		</dict>
 		<key>Modules/AdswizzSDK.swiftmodule/arm64-apple-tvos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Qo/HmudrCVwIwChf8skIVHo7rbEef/Hfh8Vm7WbDX6I=
+			ydgwEr6AWqu/g3Z+5RIRtlusRPmfLy/85XViM7GB5IA=
 			</data>
 		</dict>
 		<key>Modules/AdswizzSDK.swiftmodule/arm64-apple-tvos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PWxtB0VynWrp2Wc0X6ZA6b+JCfeLCjfu0KSZ7idWD1Q=
+			463cR9tpNIVIwTRhAK9vi+6E8ZvqBjTM+s9ynRv+Nd8=
 			</data>
 		</dict>
 		<key>Modules/AdswizzSDK.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FbrSUQzepaKjicDtjHZLFld9BcF7pc0Pcc60Z+t/j2Y=
+			wXs1tg5tc/ce2W9Moj5EYVhiaHEl0jwfBteRrgsZF9s=
 			</data>
 		</dict>
 		<key>Modules/AdswizzSDK.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			oGXKVY5VzTsuuNDu3y7XpKQw38KG/9YADhzn9m7zHOk=
+			wARRSPgM7uIOiIx08+nVNQdKK264GU1ACGRFLC/Ed7g=
 			</data>
 		</dict>
 		<key>Modules/AdswizzSDK.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			a7ISp5dtBPd6Pp+pbJsRMyPfrJEFRnbOvGheYpxW2TM=
+			gq+ZdWoJrkbAwCjIZLR0fnb0leeB6daR8uIm63XtTXI=
 			</data>
 		</dict>
 		<key>Modules/AdswizzSDK.swiftmodule/x86_64-apple-tvos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			37f9NrH0dUAF/nBJZ16l085konhrS3RWEXs2z0WUpRg=
+			oTEWmujQUQHmX593rva7BUPF3tATAulaI+VoAtzzV+U=
 			</data>
 		</dict>
 		<key>Modules/AdswizzSDK.swiftmodule/x86_64-apple-tvos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			a7ISp5dtBPd6Pp+pbJsRMyPfrJEFRnbOvGheYpxW2TM=
+			gq+ZdWoJrkbAwCjIZLR0fnb0leeB6daR8uIm63XtTXI=
 			</data>
 		</dict>
 		<key>Modules/AdswizzSDK.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			iY+P307pmujwtAKIGTdXCGANT7dDwmxR4TVSCVLon2U=
+			rzv1AE3ixbO2tVLUFd4jWQXicGEh1SZZGFXU3LjCNcQ=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -415,7 +415,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			2MQAucL+v1/MK9ev/xyersf3xX1Sem9Al0agtfRVpFU=
+			Hmviu/mn7st2U7YIJBeWxHpWCsPQgaFa/3TEpSyPjLA=
 			</data>
 		</dict>
 	</dict>

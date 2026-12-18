@@ -55,7 +55,6 @@ private extension CalendarRequester {
             }
         }
         
-#if swift(>=5.9)
         if #available(iOS 17.0, *) {
             switch calendarAccess {
             case .writeOnly:
@@ -76,9 +75,6 @@ private extension CalendarRequester {
         } else {
             EKEventStore().requestAccess(to: .event, completion: completed)
         }
-#else
-        EKEventStore().requestAccess(to: .event, completion: completed)
-#endif
     }
         
     func internalDidRequest(_ completion: @escaping RequestCompletion) {
@@ -103,13 +99,7 @@ extension PermissionValue {
         switch status.status {
         case .notDetermined: self = .notAsked
         case .denied, .restricted: self = .denied
-#if swift(>=5.9)
-        //iOS 17+ with XCode >= 15.0
         case .writeOnly, .fullAccess: self = .granted
-#else
-        //Deprecated in iOS 17 with XCode <= 15.0
-        case .authorized: self = .granted
-#endif
         default: self = .cantAsk
         }
     }
@@ -122,14 +112,8 @@ extension PermissionValue {
         switch status.status {
         case .notDetermined: self = .notAsked
         case .denied, .restricted: self = .denied
-#if swift(>=5.9)
-        //iOS 17+ with XCode >= 15.0
         case .writeOnly: self = .denied
         case .fullAccess: self = .granted
-#else
-        //Deprecated in iOS 17 with XCode <= 15.0
-        case .authorized: self = .granted
-#endif
         default: self = .cantAsk
         }
     }

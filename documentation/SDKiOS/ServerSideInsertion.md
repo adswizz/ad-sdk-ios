@@ -238,7 +238,7 @@ Starting with SDK version 7.12.3 a new static method named `decorate(_ url: URL)
 Example of usage:
 
 ```swift
-        guard let url = URL("http://sdk.mobile.streaming.adswizz.com:8500/shakeDemo") else { return }
+        guard let url = URL("https://streaming.sdk.eks.devel.adswizz.com/shakeDemo") else { return }
         do {
             let decoratedURL = try AdswizzAdStreamManager.decorate(url)
             print("AdswizzAdStreamManager.decorateUrl: ", url, decoratedURL)
@@ -248,9 +248,9 @@ Example of usage:
 ```
 
 ```
-http://sdk.mobile.streaming.adswizz.com:8500/shakeDemo
+https://streaming.sdk.eks.devel.adswizz.com/shakeDemo
 
 will be transformed in
 
-http:/sdk.mobile.streaming.adswizz.com:8500/shakeDemo?aw_0_1st.sessionid=1748273017863.617.361522&aw_0_1st.cb=1748273092831.468018.22209&aw_0_1st.version=7.12.3%3Aios18.2&aw_0_awz.appVers=1.0%3A1&aw_0_req.lmt=1&aw_0_1st.ts=1748273092&aw_0_req.bundleId=com.adswizz.Artemis&aw_0_1st.playerId=artemisSwiftIos&aw_0_req.permissions=NNNNNNNNN11NN&calendar=N&sdkiad=1&call=1&pkpass=1&companionAds=true&aw_0_req.wopp=0&aw_0_req.appState=fg&aw_0_awz.listenerid=00000000-0000-0000-0000-000000000000
+https://streaming.sdk.eks.devel.adswizz.com/shakeDemo?aw_0_1st.sessionid=1748273017863.617.361522&aw_0_1st.cb=1748273092831.468018.22209&aw_0_1st.version=7.12.3%3Aios18.2&aw_0_awz.appVers=1.0%3A1&aw_0_req.lmt=1&aw_0_1st.ts=1748273092&aw_0_req.bundleId=com.adswizz.Artemis&aw_0_1st.playerId=artemisSwiftIos&aw_0_req.permissions=NNNNNNNNN11NN&calendar=N&sdkiad=1&call=1&pkpass=1&companionAds=true&aw_0_req.wopp=0&aw_0_req.appState=fg&aw_0_awz.listenerid=00000000-0000-0000-0000-000000000000
 ```

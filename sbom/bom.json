@@ -5,11 +5,11 @@
   "metadata": {
     "component": {
       "type": "library",
-      "bom-ref": "pkg:generic/adswizz-ios-sdk@8.0.3",
+      "bom-ref": "pkg:generic/adswizz-ios-sdk@8.1.0",
       "name": "AdsWizz iOS SDK",
-      "version": "8.0.3",
+      "version": "8.1.0",
       "group": "com.adswizz",
-      "purl": "pkg:generic/adswizz-ios-sdk@8.0.3",
+      "purl": "pkg:generic/adswizz-ios-sdk@8.1.0",
       "description": "AdsWizz iOS SDK release, distributed as independent CocoaPods podspecs.",
       "supplier": {
         "name": "AdsWizz, Inc.",
@@ -42,10 +42,10 @@
   "components": [
     {
       "type": "library",
-      "bom-ref": "pkg:cocoapods/AdswizzSDK@8.0.3",
+      "bom-ref": "pkg:cocoapods/AdswizzSDK@8.1.0",
       "name": "AdswizzSDK",
-      "version": "8.0.3",
-      "purl": "pkg:cocoapods/AdswizzSDK@8.0.3",
+      "version": "8.1.0",
+      "purl": "pkg:cocoapods/AdswizzSDK@8.1.0",
       "description": "Bundle build (Config/Bundle.xcconfig BUILD_BUNDLE) — all AdsWizz modules plus the submodules glued into one binary. Ships as AdswizzSDK.xcframework + AdswizzSDKCore.xcframework.",
       "supplier": {
         "name": "AdsWizz, Inc.",
@@ -74,10 +74,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:cocoapods/AdswizzWatchSDK@8.0.3",
+      "bom-ref": "pkg:cocoapods/AdswizzWatchSDK@8.1.0",
       "name": "AdswizzWatchSDK",
-      "version": "8.0.3",
-      "purl": "pkg:cocoapods/AdswizzWatchSDK@8.0.3",
+      "version": "8.1.0",
+      "purl": "pkg:cocoapods/AdswizzWatchSDK@8.1.0",
       "description": "Ships NO third-party code. Verified: 0 SwiftProtobuf references in project.pbxproj and 0 protobuf symbols via nm on the built framework (vs 4947 in AdswizzDataCollector). Its .gen dir holds visibility-stripped sources, not protobuf.",
       "supplier": {
         "name": "AdsWizz, Inc.",
@@ -106,10 +106,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:cocoapods/AdswizzSDKPinpointAnalytics@8.0.3",
+      "bom-ref": "pkg:cocoapods/AdswizzSDKPinpointAnalytics@8.1.0",
       "name": "AdswizzSDKPinpointAnalytics",
-      "version": "8.0.3",
-      "purl": "pkg:cocoapods/AdswizzSDKPinpointAnalytics@8.0.3",
+      "version": "8.1.0",
+      "purl": "pkg:cocoapods/AdswizzSDKPinpointAnalytics@8.1.0",
       "description": "The only artifact with a declared CocoaPods dependency. Scripts/Fastfile_develop:141 emits an UNVERSIONED s.dependency 'AWSCore', so the customer's resolved version may differ from the one recorded here.",
       "supplier": {
         "name": "AdsWizz, Inc.",
@@ -138,10 +138,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:cocoapods/AdswizzSDKPrivacyDataKit@8.0.3",
+      "bom-ref": "pkg:cocoapods/AdswizzSDKPrivacyDataKit@8.1.0",
       "name": "AdswizzSDKPrivacyDataKit",
-      "version": "8.0.3",
-      "purl": "pkg:cocoapods/AdswizzSDKPrivacyDataKit@8.0.3",
+      "version": "8.1.0",
+      "purl": "pkg:cocoapods/AdswizzSDKPrivacyDataKit@8.1.0",
       "description": "Core subspec is the default (Scripts/Fastfile_develop:190); the 9 optional subspecs add no third-party code. Imports only Apple frameworks.",
       "supplier": {
         "name": "AdsWizz, Inc.",
@@ -170,11 +170,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "embedded/omsdk-ios@1.6.2",
+      "bom-ref": "embedded/omsdk-ios@1.6.12",
       "name": "Open Measurement SDK (iOS)",
-      "version": "1.6.2",
-      "purl": "pkg:generic/omsdk-ios@1.6.2",
-      "description": "IAB Tech Lab Open Measurement SDK. Pre-built static library statically linked into AdswizzSDK.xcframework for viewability measurement.",
+      "version": "1.6.12",
+      "purl": "pkg:generic/omsdk-ios@1.6.12",
+      "description": "IAB Tech Lab Open Measurement SDK. Pre-built static framework statically linked into AdswizzSDK.xcframework for viewability measurement.",
       "supplier": {
         "name": "IAB Technology Laboratory",
         "url": [
@@ -192,7 +192,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "d60352cd171b2e4cdf06cedfc0125387cf53fb377dd3c82c8806706233ef6feb"
+          "content": "89cd0e73056ac30e279f95420010a48c08322179e84dddc766687ee076c76fc1"
         }
       ],
       "properties": [
@@ -202,11 +202,11 @@
         },
         {
           "name": "adswizz:versionSource",
-          "value": "OMSDK/CHANGELOG.md first entry: '## 1.6.2 - 2026-01-06'"
+          "value": "OMSDK/CHANGELOG.md first entry: '## 1.6.12 - 2026-11-02'"
         },
         {
           "name": "adswizz:hashedFile",
-          "value": "OMSDK-Static_Adswizz.xcframework/ios-arm64/libAppVerificationLibrary.a (1 of 4 slices: ios-arm64, ios-arm64_x86_64-simulator, tvos-arm64, tvos-arm64_x86_64-simulator)"
+          "value": "OMSDK-Static_Adswizz.xcframework/ios-arm64/OMSDK_Static_Adswizz.framework/OMSDK_Static_Adswizz (1 of 4 slices: ios-arm64, ios-arm64_x86_64-simulator, tvos-arm64, tvos-arm64_x86_64-simulator)"
         },
         {
           "name": "adswizz:linkage",
@@ -224,10 +224,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "embedded/omsdk-js@1.6.2",
+      "bom-ref": "embedded/omsdk-js@1.6.12",
       "name": "omsdk-v1.js",
-      "version": "1.6.2",
-      "purl": "pkg:generic/omsdk-js@1.6.2",
+      "version": "1.6.12",
+      "purl": "pkg:generic/omsdk-js@1.6.12",
       "description": "Open Measurement JavaScript session client, bundled as a resource alongside the OM SDK static library and injected into ad-creative webviews.",
       "supplier": {
         "name": "IAB Technology Laboratory",
@@ -246,7 +246,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "d8c400b9c2febf5fcc2bd7afff1c9eaec7f7c57d527a6f409746a0b5f455a455"
+          "content": "1e6be2bbf9a7eecb7653b608241796c47a560ac3d081a15aff74c4a52c8f8cb0"
         }
       ],
       "properties": [
@@ -256,7 +256,7 @@
         },
         {
           "name": "adswizz:versionSource",
-          "value": "INFERRED — assumed to track the OM SDK release it ships beside (1.6.2). The file carries no version banner. VERIFY against OM SDK release notes."
+          "value": "INFERRED — assumed to track the OM SDK release it ships beside (1.6.12). The file carries no version banner. VERIFY against OM SDK release notes."
         },
         {
           "name": "adswizz:linkage",
@@ -323,9 +323,9 @@
     },
     {
       "type": "library",
-      "bom-ref": "firstparty/omsdk-plugin-ios@c75ce68",
+      "bom-ref": "firstparty/omsdk-plugin-ios@63bdd6a",
       "name": "OMSDK-Plugin",
-      "version": "0.0.0+c75ce685c12c555c653d8cd4e8a4fbd55bd3368c",
+      "version": "0.0.0+63bdd6acc54c1624f855db1bb24fcb544493b44d",
       "description": "AdsWizz wrapper around the IAB Open Measurement SDK, and the vehicle by which the OM SDK and omsdk-v1.js enter the shipped binary. First-party; no upstream semver tag.",
       "supplier": {
         "name": "AdsWizz, Inc."
@@ -341,7 +341,7 @@
       "properties": [
         {
           "name": "adswizz:provenance",
-          "value": "submodules/omsdk-plugin-ios @ c75ce685c12c555c653d8cd4e8a4fbd55bd3368c"
+          "value": "submodules/omsdk-plugin-ios @ 63bdd6acc54c1624f855db1bb24fcb544493b44d"
         },
         {
           "name": "adswizz:versionSource",
@@ -363,9 +363,9 @@
     },
     {
       "type": "library",
-      "bom-ref": "firstparty/mercury-analytic-plugin-ios@9942531",
+      "bom-ref": "firstparty/mercury-analytic-plugin-ios@22db2bc",
       "name": "MercuryAnalytics-Plugin",
-      "version": "0.0.0+99425314b6017c3a0a5de215eaf1b9df3094cb03",
+      "version": "0.0.0+22db2bc993bb87d52b4bec4e9c158342351640bf",
       "description": "AdsWizz Mercury analytics plugin, compiled into the AdswizzSDK bundle build. First-party; no upstream semver tag.",
       "supplier": {
         "name": "AdsWizz, Inc."
@@ -381,7 +381,7 @@
       "properties": [
         {
           "name": "adswizz:provenance",
-          "value": "submodules/mercury-analytic-plugin-ios @ 99425314b6017c3a0a5de215eaf1b9df3094cb03"
+          "value": "submodules/mercury-analytic-plugin-ios @ 22db2bc993bb87d52b4bec4e9c158342351640bf"
         },
         {
           "name": "adswizz:versionSource",
@@ -493,45 +493,45 @@
   ],
   "dependencies": [
     {
-      "ref": "pkg:generic/adswizz-ios-sdk@8.0.3",
+      "ref": "pkg:generic/adswizz-ios-sdk@8.1.0",
       "dependsOn": [
-        "pkg:cocoapods/AdswizzSDK@8.0.3",
-        "pkg:cocoapods/AdswizzWatchSDK@8.0.3",
-        "pkg:cocoapods/AdswizzSDKPinpointAnalytics@8.0.3",
-        "pkg:cocoapods/AdswizzSDKPrivacyDataKit@8.0.3"
+        "pkg:cocoapods/AdswizzSDK@8.1.0",
+        "pkg:cocoapods/AdswizzWatchSDK@8.1.0",
+        "pkg:cocoapods/AdswizzSDKPinpointAnalytics@8.1.0",
+        "pkg:cocoapods/AdswizzSDKPrivacyDataKit@8.1.0"
       ]
     },
     {
-      "ref": "pkg:cocoapods/AdswizzSDK@8.0.3",
+      "ref": "pkg:cocoapods/AdswizzSDK@8.1.0",
       "dependsOn": [
-        "embedded/omsdk-ios@1.6.2",
-        "embedded/omsdk-js@1.6.2",
+        "embedded/omsdk-ios@1.6.12",
+        "embedded/omsdk-js@1.6.12",
         "embedded/swift-protobuf@1.35.1",
-        "firstparty/omsdk-plugin-ios@c75ce68",
-        "firstparty/mercury-analytic-plugin-ios@9942531",
+        "firstparty/omsdk-plugin-ios@63bdd6a",
+        "firstparty/mercury-analytic-plugin-ios@22db2bc",
         "firstparty/sonar-protobuf@2ada317"
       ]
     },
     {
-      "ref": "pkg:cocoapods/AdswizzWatchSDK@8.0.3",
+      "ref": "pkg:cocoapods/AdswizzWatchSDK@8.1.0",
       "dependsOn": []
     },
     {
-      "ref": "pkg:cocoapods/AdswizzSDKPinpointAnalytics@8.0.3",
+      "ref": "pkg:cocoapods/AdswizzSDKPinpointAnalytics@8.1.0",
       "dependsOn": [
         "dependency/AWSCore@2.37.2"
       ]
     },
     {
-      "ref": "pkg:cocoapods/AdswizzSDKPrivacyDataKit@8.0.3",
+      "ref": "pkg:cocoapods/AdswizzSDKPrivacyDataKit@8.1.0",
       "dependsOn": []
     },
     {
-      "ref": "embedded/omsdk-ios@1.6.2",
+      "ref": "embedded/omsdk-ios@1.6.12",
       "dependsOn": []
     },
     {
-      "ref": "embedded/omsdk-js@1.6.2",
+      "ref": "embedded/omsdk-js@1.6.12",
       "dependsOn": []
     },
     {
@@ -539,11 +539,11 @@
       "dependsOn": []
     },
     {
-      "ref": "firstparty/omsdk-plugin-ios@c75ce68",
+      "ref": "firstparty/omsdk-plugin-ios@63bdd6a",
       "dependsOn": []
     },
     {
-      "ref": "firstparty/mercury-analytic-plugin-ios@9942531",
+      "ref": "firstparty/mercury-analytic-plugin-ios@22db2bc",
       "dependsOn": []
     },
     {

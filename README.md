@@ -6,7 +6,7 @@ The only audio-centric SDK to Drive Innovation & Differentiation in Audio moneti
 
 * Xcode 26.0+ (latest recommended). **_AdswizzSDK_** `v8.0.0` binaries are built with Xcode 26.4.1 and Swift 6, so your toolchain needs a Swift 6 compiler to read the concurrency annotations they export
 * Swift 5.9+ if your app is written in Swift or Objective-C. Your app may stay in the **Swift 5 language mode**; adopting the Swift 6 language mode is optional
-* iOS 13.0+, tvOS 13.0+, watchOS 6.1+
+* iOS 15.0+, tvOS 15.0+, watchOS 6.1+
 
 > Upgrading from `v7.x`? The public API is now explicit about the main actor. Read the [v8.0.0 migration guide](https://docs.sdk.adswizz.com/#/iOS/SDKMigrations/v8_0_0) first — for most apps the change is annotating the types that own the SDK managers with `@MainActor`.
 

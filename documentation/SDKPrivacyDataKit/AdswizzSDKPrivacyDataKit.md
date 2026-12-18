@@ -1,6 +1,6 @@
 # AdswizzSDK PrivacyData Kit
 
-Moving further with the release of **_AdswizzSDK_** [v7.10.0](/iOS/CHANGELOG#_7100-2024-10-25) and beyond, we're introducing an optional component suite called **AdswizzSDKPrivacyDataKit** which replaces the old mandatory dependency named **_AdswizzPrivacyData.framework_**. It is designed to act as an optional dependency for **_AdswizzSDK_** and easy to install with your favourite dependency integration manager.
+Moving further with the release of **_AdswizzSDK_** [v7.10.0](/iOS/CHANGELOG#_7100---2024-10-25) and beyond, we're introducing an optional component suite called **AdswizzSDKPrivacyDataKit** which replaces the old mandatory dependency named **_AdswizzPrivacyData.framework_**. It is designed to act as an optional dependency for **_AdswizzSDK_** and easy to install with your favourite dependency integration manager.
 
 ## What is AdswizzSDKPrivacyDataKit?
 **_AdswizzSDKPrivacyDataKit_** is an optional suite of frameworks for **_AdswizzSDK_** on iOS, that has all the Privacy-Sensitive API required by certain features bundled within the **AdswizzSDK.xcframework**. **_AdswizzSDKPrivacyData_**'s purpose is to facilitate the interoperability with **AdswizzSDK** and to allow your app to manage sensitive APIs (such as permission APIs) without adding unwanted permission usage decription strings in the app's `Info.plist` manifest. 

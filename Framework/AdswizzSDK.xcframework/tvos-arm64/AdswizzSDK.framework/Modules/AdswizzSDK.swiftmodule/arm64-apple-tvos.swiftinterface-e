@@ -1,13 +1,12 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.3.1 effective-5.10 (swiftlang-6.3.1.1.2 clang-2100.0.123.102)
-// swift-module-flags: -target arm64-apple-tvos13.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-upcoming-feature ConciseMagicFile -enable-upcoming-feature ForwardTrailingClosures -enable-upcoming-feature DeprecateApplicationMain -enable-upcoming-feature ImportObjcForwardDeclarations -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature IsolatedDefaultValues -enable-upcoming-feature GlobalConcurrency -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature ImplicitOpenExistentials -enable-upcoming-feature RegionBasedIsolation -enable-upcoming-feature DynamicActorIsolation -enable-upcoming-feature NonfrozenEnumExhaustivity -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name AdswizzSDK
+// swift-compiler-version: Apple Swift version 6.3.1 (swiftlang-6.3.1.1.2 clang-2100.0.123.102)
+// swift-module-flags: -target arm64-apple-tvos15.0 -enable-objc-interop -enable-library-evolution -swift-version 6 -O -enable-experimental-feature DebugDescriptionMacro -module-name AdswizzSDK
 // swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3.1
 @preconcurrency import AVFoundation
 import AdSupport
 @_exported import AdswizzSDK
 import AdswizzSDKCore
 import AudioToolbox
-import SystemConfiguration.CaptiveNetwork
 import Combine
 import CommonCrypto
 @preconcurrency import CoreData
@@ -20,7 +19,6 @@ import MobileCoreServices
 @preconcurrency import Network
 import Swift
 import SwiftUI
-import SystemConfiguration
 import UIKit
 import _Concurrency
 import _StringProcessing
@@ -106,7 +104,7 @@ extension AdswizzSDK.TrackingPermissionController {
   @objc var metadata: [any AdswizzSDK.AdStreamDVRMetadataValue] { get }
 }
 extension AdswizzSDK.AdPodcastManager {
-  @_Concurrency.MainActor @objc override dynamic open func observeValue(forKeyPath keyPath: Swift.String?, of object: Any?, change: [Foundation.NSKeyValueChangeKey : Any]?, context: Swift.UnsafeMutableRawPointer?)
+  @objc override dynamic open func observeValue(forKeyPath keyPath: Swift.String?, of object: Any?, change: [Foundation.NSKeyValueChangeKey : Any]?, context: Swift.UnsafeMutableRawPointer?)
 }
 public typealias AdManagerOwner = AdswizzSDK.AdManager
 @_Concurrency.MainActor @objc(AASDKInteractiveAdManagerDelegate) public protocol InteractiveAdManagerDelegate {
@@ -226,7 +224,7 @@ extension AdswizzSDK.AdswizzAdStreamManager {
   }
   @_Concurrency.MainActor @objc override dynamic public init(frame: CoreFoundation.CGRect)
   @_Concurrency.MainActor @objc required dynamic public init?(coder aDecoder: Foundation.NSCoder)
-  @_Concurrency.MainActor @objc override dynamic public func awakeFromNib()
+  @objc override dynamic public func awakeFromNib()
   @_Concurrency.MainActor @objc override dynamic public func layoutSubviews()
   @_Concurrency.MainActor @objc override dynamic public func didMoveToSuperview()
   @_Concurrency.MainActor @objc override dynamic public func didMoveToWindow()
@@ -242,8 +240,8 @@ extension AdswizzSDK.AdswizzAdStreamManager {
     @objc get
   }
   @_Concurrency.MainActor @objc override dynamic public func updateConstraints()
-  @objc isolated deinit
   @objc @_Concurrency.MainActor public func activateIfNeeded()
+  @objc deinit
 }
 extension AdswizzSDK.AdCompanionView : UIKit.UIGestureRecognizerDelegate {
   @_Concurrency.MainActor @preconcurrency @objc dynamic public func gestureRecognizer(_ gestureRecognizer: UIKit.UIGestureRecognizer, shouldRecognizeSimultaneouslyWith otherGestureRecognizer: UIKit.UIGestureRecognizer) -> Swift.Bool
@@ -319,8 +317,8 @@ extension AdswizzSDK.AdData {
   }
   @_Concurrency.MainActor @objc override dynamic public init(frame: CoreFoundation.CGRect)
   @_Concurrency.MainActor @objc required dynamic public init?(coder: Foundation.NSCoder)
-  @_Concurrency.MainActor @objc override dynamic public func awakeFromNib()
-  @objc isolated deinit
+  @objc override dynamic public func awakeFromNib()
+  @objc deinit
   @objc @_Concurrency.MainActor public func didHandleClickThrough()
 }
 extension AdswizzSDK.AdVideoView {
@@ -554,7 +552,7 @@ extension AVFAudio.AVAudioSession.Port : @retroactive Swift.Codable {
   @objc var uri: Swift.String { get }
   @objc var creativeType: Swift.String { get }
 }
-@objc(AASDKCompanionRenderingMode) public enum CompanionRenderingMode : Swift.Int {
+@objc(AASDKCompanionRenderingMode) public enum CompanionRenderingMode : Swift.Int, Swift.Sendable {
   case def
   case endCard
   case concurrent
@@ -564,7 +562,7 @@ extension AVFAudio.AVAudioSession.Port : @retroactive Swift.Codable {
     get
   }
 }
-@objc(AASDKCompanionResource) public protocol CompanionResource : ObjectiveC.NSObjectProtocol {
+@objc(AASDKCompanionResource) public protocol CompanionResource : ObjectiveC.NSObjectProtocol, Swift.Sendable {
   @objc var staticRes: [any AdswizzSDK.StaticResource]? { get }
 }
 @objc(AASDKCompanion) public protocol Companion : ObjectiveC.NSObjectProtocol {
@@ -591,7 +589,7 @@ public protocol BatchModelable {
   var uuid: Foundation.UUID { get }
   var createdAt: Foundation.Date { get }
 }
-@objc(AASDKVastTrackingEvent) public enum VastTrackingEvent : Swift.Int, Swift.CaseIterable {
+@objc(AASDKVastTrackingEvent) public enum VastTrackingEvent : Swift.Int, Swift.CaseIterable, Swift.Sendable {
   case unknown
   case mute
   case unmute
@@ -709,7 +707,7 @@ extension Dispatch.DispatchQueue : AdswizzSDK.Dispatcher {
   public func asyncDispatch(task: @escaping @Sendable () -> Swift.Void)
 }
 extension AdswizzSDK.AdStreamManager {
-  @_Concurrency.MainActor @objc override dynamic open func observeValue(forKeyPath keyPath: Swift.String?, of object: Any?, change: [Foundation.NSKeyValueChangeKey : Any]?, context: Swift.UnsafeMutableRawPointer?)
+  @objc override dynamic open func observeValue(forKeyPath keyPath: Swift.String?, of object: Any?, change: [Foundation.NSKeyValueChangeKey : Any]?, context: Swift.UnsafeMutableRawPointer?)
 }
 extension AdswizzSDK.AdswizzAdPodcastManager {
   @_inheritsConvenienceInitializers @objc(AASDKAdswizzAdPodcastManagerBuilder) public class Builder : ObjectiveC.NSObject {
@@ -800,7 +798,7 @@ extension AdswizzSDK.VastCreativeExtension {
   @objc var type: Swift.String? { get }
   @objc var xmlString: Swift.String { get }
 }
-@objc(AASDKVastAdParameters) public protocol VastAdParameters : ObjectiveC.NSObjectProtocol {
+@objc(AASDKVastAdParameters) public protocol VastAdParameters : ObjectiveC.NSObjectProtocol, Swift.Sendable {
   @objc var xmlEncoded: Foundation.NSNumber? { get }
   @objc var xmlString: Swift.String { get }
 }
@@ -817,10 +815,12 @@ extension AdswizzSDK.VastCreativeExtension {
   @objc var id: Swift.String? { get }
   @objc var content: Swift.String { get }
 }
-extension AdswizzSDKCore.AdLogger.Level : @retroactive Swift.Comparable {
+extension AdswizzSDKCore.AdLogger.Level : @retroactive Swift.Comparable, @retroactive Swift.CustomStringConvertible {
+}
+extension AdswizzSDKCore.AdLogger.Level {
   public static func < (lhs: AdswizzSDKCore.AdLogger.Level, rhs: AdswizzSDKCore.AdLogger.Level) -> Swift.Bool
 }
-extension AdswizzSDKCore.AdLogger.Level : @retroactive Swift.CustomStringConvertible {
+extension AdswizzSDKCore.AdLogger.Level {
   public var description: Swift.String {
     get
   }
@@ -1097,7 +1097,7 @@ public typealias AdswizzSDKInitCompletion = () -> ()
     get
   }
 }
-@_hasMissingDesignatedInitializers @objc(AASDKAdswizzCCPAConfig) final public class AdswizzCCPAConfig : ObjectiveC.NSObject, @unchecked Swift.Sendable {
+@_hasMissingDesignatedInitializers @objc(AASDKAdswizzCCPAConfig) final public class AdswizzCCPAConfig : ObjectiveC.NSObject, Swift.Sendable {
   @_inheritsConvenienceInitializers @objc(AASDKAdswizzCCPAConfigBuilder) final public class Builder : ObjectiveC.NSObject {
     @objc final public func with(explicitNotice: AdswizzSDK.CCPAConsent) -> AdswizzSDK.AdswizzCCPAConfig.Builder
     @objc final public func with(optOut: AdswizzSDK.CCPAConsent) -> AdswizzSDK.AdswizzCCPAConfig.Builder

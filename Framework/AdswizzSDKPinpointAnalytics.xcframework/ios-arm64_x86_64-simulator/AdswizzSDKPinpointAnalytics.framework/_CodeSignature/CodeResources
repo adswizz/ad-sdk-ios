@@ -38,47 +38,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		v7Z0rzBf4ti24H3mRb2vL20mCHE=
+		1mSR/7aULuquZUl9zzRfAa9unE0=
 		</data>
 		<key>Modules/AdswizzSDKPinpointAnalytics.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		kqDLNGgkElepYHfLBzWBi+jlqGY=
+		74Vn8pG8nkc5BD1+0TrmZFql7l8=
 		</data>
 		<key>Modules/AdswizzSDKPinpointAnalytics.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		qEWEAr+h+wPQKouhk6L8WGMoQ7Q=
+		3UIvtnNUGHR/v3kl5gkDeyrGnnk=
 		</data>
 		<key>Modules/AdswizzSDKPinpointAnalytics.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		41HvEhocnLTlVydiHkXA1RMKcAw=
+		xc1S0c/Z3hQ95KROrSz3taW5N84=
 		</data>
 		<key>Modules/AdswizzSDKPinpointAnalytics.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		qEWEAr+h+wPQKouhk6L8WGMoQ7Q=
+		3UIvtnNUGHR/v3kl5gkDeyrGnnk=
 		</data>
 		<key>Modules/AdswizzSDKPinpointAnalytics.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		gdfOcsvb1Qm05avoaQY6jzJpsd8=
+		Lf8QVnOZcRuZv7eDvwzgGzkAqpY=
 		</data>
 		<key>Modules/AdswizzSDKPinpointAnalytics.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		kqDLNGgkElepYHfLBzWBi+jlqGY=
+		74Vn8pG8nkc5BD1+0TrmZFql7l8=
 		</data>
 		<key>Modules/AdswizzSDKPinpointAnalytics.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		iJhg1guRKVsPLp0DruGMX8YeuJY=
+		+mZVI36KQP+8TlFecJoBvBb76bc=
 		</data>
 		<key>Modules/AdswizzSDKPinpointAnalytics.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		5EheJ8N0YQm4hxoOjuT19/65OQE=
+		7T/Njzw/4G/jGxkiFkjJfNNw49M=
 		</data>
 		<key>Modules/AdswizzSDKPinpointAnalytics.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		iJhg1guRKVsPLp0DruGMX8YeuJY=
+		+mZVI36KQP+8TlFecJoBvBb76bc=
 		</data>
 		<key>Modules/AdswizzSDKPinpointAnalytics.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		eMJIPlnDDRVKiU8RSkkmEjKi+1A=
+		WOn1IUQJDGDzrxmynsOPlX1VI6k=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -151,70 +151,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			YFfTcet7Ii6Kh41CP5ZFblxH+mqn4tdDLzteCMwPwBE=
+			A2E+f8rPmkvEGJrOynAxHeKIpJ5HR6eNyXRkymalmZo=
 			</data>
 		</dict>
 		<key>Modules/AdswizzSDKPinpointAnalytics.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			d3ZgOye9z2ILv9wk9uJtC2+VPOx0YDbb5knJnOMvbnM=
+			L6CcG638oYzeFHcqK55Qn0byY6YBaCT9MlsG6Qo0dAY=
 			</data>
 		</dict>
 		<key>Modules/AdswizzSDKPinpointAnalytics.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KHvwoqJByAQle/DFbXAenk66W+sBaVUbxIWTyxIBVHI=
+			BvibAPHFrpIPd0Bi1gCHgbQMmrfPUSoE3OjTRLMVnZ0=
 			</data>
 		</dict>
 		<key>Modules/AdswizzSDKPinpointAnalytics.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			d3ZgOye9z2ILv9wk9uJtC2+VPOx0YDbb5knJnOMvbnM=
+			L6CcG638oYzeFHcqK55Qn0byY6YBaCT9MlsG6Qo0dAY=
 			</data>
 		</dict>
 		<key>Modules/AdswizzSDKPinpointAnalytics.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Clc3A/rLqdtYpIVxghhn4VqUfX/K0G4m1PDIMhsIccQ=
+			XNWPYAKSueBjbpDUmC5++Ta7FZ2XShQd/kQvPC4INVg=
 			</data>
 		</dict>
 		<key>Modules/AdswizzSDKPinpointAnalytics.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			YFfTcet7Ii6Kh41CP5ZFblxH+mqn4tdDLzteCMwPwBE=
+			A2E+f8rPmkvEGJrOynAxHeKIpJ5HR6eNyXRkymalmZo=
 			</data>
 		</dict>
 		<key>Modules/AdswizzSDKPinpointAnalytics.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GrLmJY+omRMtf+r1fGwBF+heQJVP4TtNfD6gY7QGOTc=
+			CasGpc+vWjfaCCdTjGOBPvHmSqQ1IMZBliFxbxv5qIo=
 			</data>
 		</dict>
 		<key>Modules/AdswizzSDKPinpointAnalytics.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			z1H/ilkZL0Ocss2E7VeDdrcsbgBa1fXv6MDzGCP8qwA=
+			P1Nc+YVB0bbB00ky95F8KCacBI0F+PU7F02+Ek8OIQo=
 			</data>
 		</dict>
 		<key>Modules/AdswizzSDKPinpointAnalytics.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GrLmJY+omRMtf+r1fGwBF+heQJVP4TtNfD6gY7QGOTc=
+			CasGpc+vWjfaCCdTjGOBPvHmSqQ1IMZBliFxbxv5qIo=
 			</data>
 		</dict>
 		<key>Modules/AdswizzSDKPinpointAnalytics.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Zg+sePyaVlhUPRLRYaOOlr+pzW9+j7Iv+l7PumqZadI=
+			O3MWvEfbIwx6MeRcYpIntV6GQ2wSYKc5N4/u+rQZAsc=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

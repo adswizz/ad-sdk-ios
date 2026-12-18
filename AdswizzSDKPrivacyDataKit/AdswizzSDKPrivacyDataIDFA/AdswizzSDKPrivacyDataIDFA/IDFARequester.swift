@@ -8,10 +8,7 @@
 
 import Foundation
 import AdswizzSDKPrivacyDataCore
-import AdSupport
-#if canImport(AppTrackingTransparency)
 import AppTrackingTransparency
-#endif
 
 /// Requester implementation for the IDFA (tracking) system permission as defined under Apple's ATT framework.
 ///
@@ -28,17 +25,9 @@ import AppTrackingTransparency
     }
     
     func request(completion: @escaping RequestCompletion) {
-        #if canImport(AppTrackingTransparency)
-            if #available(iOS 14, tvOS 14, *) {
-                ATTrackingManager.requestTrackingAuthorization { status in
-                    completion(RequestResult(success: PermissionValue(from: IDFAPemissionStatus(from: status))))
-                }
-            } else {
-                completion(RequestResult(success: .granted))
-            }
-        #else
-            completion(.success(.granted))
-        #endif
+        ATTrackingManager.requestTrackingAuthorization { status in
+            completion(RequestResult(success: PermissionValue(from: IDFAPemissionStatus(from: status))))
+        }
     }
 }
 
@@ -49,9 +38,7 @@ enum IDFAPemissionStatus: String {
     case restricted
 }
 
-#if canImport(AppTrackingTransparency)
 extension IDFAPemissionStatus {
-    @available(iOS 14, tvOS 14, *)
     init(from status: ATTrackingManager.AuthorizationStatus) {
         switch status {
         case .restricted: self = .restricted
@@ -66,20 +53,9 @@ extension IDFAPemissionStatus {
 
 extension IDFAPemissionStatus {
     static var current: IDFAPemissionStatus {
-        if #available(iOS 14, tvOS 14, *) {
-            return IDFAPemissionStatus(from: ATTrackingManager.trackingAuthorizationStatus)
-        } else {
-            return ASIdentifierManager.shared().isAdvertisingTrackingEnabled ? .authorized : .denied
-        }
+        return IDFAPemissionStatus(from: ATTrackingManager.trackingAuthorizationStatus)
     }
 }
-#else
-extension IDFAPemissionStatus {
-    static var current: IDFAPemissionStatus {
-        return ASIdentifierManager.shared().isAdvertisingTrackingEnabled ? .authorized : .denied
-    }
-}
-#endif
 
 extension PermissionValue {
     init(from status: IDFAPemissionStatus) {

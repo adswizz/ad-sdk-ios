@@ -58,15 +58,7 @@ extension LocationRequester: CLLocationManagerDelegate {
         //Fix for AASDK-1981.
         //update the current status if needed
         lock.lock()
-#if canImport(AppTrackingTransparency)
-        if #available(iOS 14.0, tvOS 14.0, *) {
-            currentStatus = manager.authorizationStatus
-        } else {
-            currentStatus = .denied
-        }
-#else
-        currentStatus = CLLocationManager.authorizationStatus()
-#endif
+        currentStatus = manager.authorizationStatus
         //end update
         lock.unlock()
 
